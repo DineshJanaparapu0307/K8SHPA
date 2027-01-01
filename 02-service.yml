@@ -10,7 +10,7 @@ spec:
   selector:
     app: hpa-demo
   ports:
-    name: http
+  - name: http
     port: 80
     targetPort: 80
     nodePort: 30080
