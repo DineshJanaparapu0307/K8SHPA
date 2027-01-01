@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: hpa-demo
+  namespace: hpa-demo
+  labels:
+    app: hpa-demo
+spec:
+  type: NodePort
+  selector:
+    app: hpa-demo
+  ports:
+    name: http
+    port: 80
+    targetPort: 80
+    nodePort: 30080
